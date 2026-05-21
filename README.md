@@ -4,7 +4,7 @@
 
 > Dedi Irawan, Sudarmaji  
 > Fakultas Ilmu Komputer, Universitas Muhammadiyah Metro, Indonesia  
-> *International Journal of Advances in Intelligent Informatics (IJAIN), 2025*
+> *International Journal of Advances in Intelligent Informatics (IJAIN), 2026*
 
 ---
 
