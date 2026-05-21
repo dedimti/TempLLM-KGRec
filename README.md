@@ -293,8 +293,8 @@ TempLLM-KGRec/
   title={TempLLM-KGRec: Temporal Knowledge Graph Reasoning with Large Language Model Integration for Cold-Start Recommendation},
   author={Irawan, Dedi and Sudarmaji},
   journal={International Journal of Advances in Intelligent Informatics},
-  volume={11},
-  year={2025},
+  volume={xx},
+  year={2026},
   publisher={Universitas Ahmad Dahlan},
   doi={10.26555/ijain.v11iX.XXXX}
 }
