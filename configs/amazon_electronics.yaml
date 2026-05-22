@@ -1,0 +1,46 @@
+# TempLLM-KGRec Configuration — Amazon Electronics
+dataset: amazon_electronics
+data_dir: data/processed/amazon_electronics/
+
+embedding_dim: 256
+llm_dim: 4096
+gnn_layers: 3
+
+delta_t: 30
+lambda_decay: 0.1
+min_lifetime_days: 5
+num_snapshots: 36
+
+llm_model: meta-llama/Meta-Llama-3-8B
+llm_batch_size: 64
+anchor_ratio: 0.10
+min_anchor_degree: 3
+
+ssl_temperature: 0.2
+edge_dropout: 0.20
+feature_mask_ratio: 0.15
+
+maml_inner_lr: 0.01
+maml_support_size: 5
+maml_inner_steps: 2
+schema_dim: 34
+
+beta_init: [0.5, 0.3, 0.2]
+
+learning_rate: 0.001
+batch_size: 2048
+negative_samples: 200
+mu1: 0.05
+mu2: 0.10
+
+warmup_epochs: 30
+patience: 10
+max_epochs: 200
+
+eval_k_list: [10, 20]
+full_ranking: true
+cold_start_k: 5
+
+device: cuda
+num_workers: 4
+seed: 42

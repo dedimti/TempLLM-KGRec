@@ -4,7 +4,7 @@
 
 > Dedi Irawan, Sudarmaji  
 > Fakultas Ilmu Komputer, Universitas Muhammadiyah Metro, Indonesia  
-> *International Journal of Advances in Intelligent Informatics (IJAIN), 2026*
+> *International Journal of Advances in Intelligent Informatics (IJAIN), 2025*
 
 ---
 
@@ -293,8 +293,8 @@ TempLLM-KGRec/
   title={TempLLM-KGRec: Temporal Knowledge Graph Reasoning with Large Language Model Integration for Cold-Start Recommendation},
   author={Irawan, Dedi and Sudarmaji},
   journal={International Journal of Advances in Intelligent Informatics},
-  volume={xx},
-  year={2026},
+  volume={11},
+  year={2025},
   publisher={Universitas Ahmad Dahlan},
   doi={10.26555/ijain.v11iX.XXXX}
 }
